@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/compliance-framework/plugin-aws-ecr-image-policies/compare/v0.1.2...v0.1.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.23.0 ([#15](https://github.com/compliance-framework/plugin-aws-ecr-image-policies/issues/15)) ([7c40dd4](https://github.com/compliance-framework/plugin-aws-ecr-image-policies/commit/7c40dd4ea723dfeed4c8a66701d96f4e5b34a26e))
+
 ## [0.1.2](https://github.com/compliance-framework/plugin-aws-ecr-image-policies/compare/v0.1.1...v0.1.2) (2026-12-02)
 
 
